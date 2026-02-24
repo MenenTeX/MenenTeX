@@ -1,4 +1,4 @@
-<img src="assest/header.svg?v=1" />
+<img src="assets/header.svg?v=1" />
 
 ---
 
@@ -27,7 +27,7 @@
 
 ---
 
-<h2 align ="center"><img src="assest/laptop.gif" width="50"/> Technology Stack <img src="assest/laptop.gif" width="50"/></h2>
+<h2 align ="center"><img src="assets/laptop.gif" width="50"/> Technology Stack <img src="assets/laptop.gif" width="50"/></h2>
 
 
 ### Programming Languages
